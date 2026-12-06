@@ -61,9 +61,7 @@ The GitHub Actions workflow includes application checks, container validation, s
 
 For AWS authentication, the workflow uses OIDC rather than storing a long-lived AWS access key in GitHub repository secrets.
 
-The deployment process also includes health verification and logic to return to a previous image when the release verification fails.
-
-The workflow includes logic to restore the previous Lambda image when health verification fails after deployment.
+I configured GitHub Actions to deploy a digest-pinned container image to Lambda and run liveness and readiness checks. If those checks time out, the workflow attempts to restore the previous image and marks the release as failed.
 
 The recorded evidence demonstrates a previous-image rollback and restoration exercise. It does not establish that the workflow's automatic health-failure branch was exercised during that particular test.
 

@@ -12,6 +12,15 @@ https://aoun62336.github.io/
 
 ## Featured Work
 
+### OpsProof
+
+A cloud reliability operations workspace for tracking background jobs, investigating
+queue incidents, and verifying recovery. The work includes local Kubernetes trials,
+observability, and a temporary AWS EKS deployment with recorded teardown evidence.
+
+Repository:
+https://github.com/Aoun62336/OpsProof
+
 ### AssembleMonitor
 
 A construction management application with an independently
@@ -24,18 +33,6 @@ observability.
 Repository:
 https://github.com/Aoun62336/AssembleMonitor-DevOps
 
-### RenewGrid
-
-A full-stack e-waste management application with multiple
-container delivery workflows.
-
-The work includes GitHub Actions, Jenkins, GHCR, Docker Hub,
-Docker Compose, and Terraform-based management of a local
-Compose environment.
-
-Repository:
-https://github.com/Aoun62336/RenewGrid-Terraform-IaC
-
 ### CallMissed AI Workspace
 
 A React and FastAPI application with chat and browser voice
@@ -47,6 +44,18 @@ CloudWatch, and deployment health verification.
 
 Repository:
 https://github.com/Aoun62336/CallMissed-Ai-Workspace
+
+### RenewGrid
+
+A full-stack e-waste management application with multiple
+container delivery workflows.
+
+The work includes GitHub Actions, Jenkins, GHCR, Docker Hub,
+Docker Compose, and Terraform-based management of a local
+Compose environment.
+
+Repository:
+https://github.com/Aoun62336/RenewGrid-Terraform-IaC
 
 ## Architecture Visuals
 
@@ -102,7 +111,7 @@ npm run preview
 The website includes:
 
 - A professional introduction and downloadable resume.
-- Dedicated engineering case studies for AssembleMonitor, RenewGrid, and CallMissed AI Workspace.
+- Dedicated engineering case studies for OpsProof, AssembleMonitor, CallMissed AI Workspace, and RenewGrid.
 - Source-backed architecture diagrams and project evidence.
 - An interactive architecture explorer for AssembleMonitor and a full-resolution image viewer.
 - Two engineering notes on Terraform execution and Jenkins/Argo CD GitOps.

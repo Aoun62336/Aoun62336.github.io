@@ -4,7 +4,7 @@ category: "AWS / KUBERNETES / GITOPS"
 description: "AWS infrastructure and GitOps delivery for a construction management application, with Kubernetes orchestration, security controls, and observability."
 role: "Software development contributor; independent Cloud & DevOps implementation"
 period: "2026"
-order: 1
+order: 2
 technologies:
   - AWS
   - Terraform
@@ -24,7 +24,7 @@ source: "https://github.com/Aoun62336/AssembleMonitor-DevOps"
 
 AssembleMonitor is a construction management application built with React, FastAPI, and PostgreSQL.
 
-My initial internship at Noorisys Technologies focused on building the application features and database interactions. After that work, I used the project to implement a complete production environment on AWS from scratch: automating infrastructure with Terraform, setting up GitOps with Jenkins and Argo CD, and configuring OpenTelemetry observability.
+At Noorisys Technologies, I built React features for project tracking, materials, and site photos, and implemented FastAPI endpoints and PostgreSQL database operations. After the internship, I used Terraform to configure networking in the existing VPC and provision EKS and RDS. I built the Jenkins release pipeline, configured Argo CD to deploy approved Helm changes to EKS, and set up OpenTelemetry to collect metrics, logs, and traces.
 
 ## AWS infrastructure
 

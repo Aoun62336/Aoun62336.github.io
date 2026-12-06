@@ -52,6 +52,7 @@ jobs:
           set -euo pipefail
 
           test -f dist/index.html
+          test -f dist/work/opsproof/index.html
           test -f dist/work/assemblemonitor/index.html
           test -f dist/work/renewgrid/index.html
           test -f dist/work/callmissed/index.html
@@ -62,6 +63,7 @@ jobs:
 
           test -f dist/resume/Aoun_MD_Resume.pdf
           test -f dist/og/home.png
+          test -f dist/og/opsproof.png
 
           echo "Required release assets exist."
 
@@ -132,6 +134,7 @@ jobs:
           for path in \
             "" \
             "work/" \
+            "work/opsproof/" \
             "work/assemblemonitor/" \
             "work/renewgrid/" \
             "work/callmissed/" \
@@ -139,6 +142,7 @@ jobs:
             "about/" \
             "site/" \
             "resume/Aoun_MD_Resume.pdf" \
+            "og/opsproof.png" \
             "og/home.png"
           do
             URL="$SITE/$path"

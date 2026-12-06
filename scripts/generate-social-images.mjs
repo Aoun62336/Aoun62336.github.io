@@ -12,6 +12,12 @@ const cards = [
     description: "AWS  /  Kubernetes  /  Terraform  /  CI/CD",
   },
   {
+    name: "opsproof",
+    label: "SELECTED WORK / CLOUD RELIABILITY",
+    lines: ["OpsProof", "Cloud Reliability"],
+    description: "AWS EKS / OpenTelemetry / Kubernetes",
+  },
+  {
     name: "assemblemonitor",
     label: "SELECTED WORK / CLOUD ARCHITECTURE",
     lines: ["AssembleMonitor", "AWS & GitOps"],

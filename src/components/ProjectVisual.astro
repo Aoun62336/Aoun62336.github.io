@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 
+import opsProofImage from "../assets/project-media/opsproof-queue-burst.png";
 import assembleMonitorImage from "../assets/project-media/assemblemonitor-app.png";
 import renewGridImage from "../assets/project-media/renewgrid-landing-original.png";
 import callMissedImage from "../assets/project-media/callmissed-images-workspace-original.png";
@@ -12,18 +13,25 @@ interface Props {
 const { projectId } = Astro.props;
 
 const previews = {
+  opsproof: {
+    image: opsProofImage,
+    label: "Cloud reliability and recovery verification",
+    alt: "OpsProof Queue Burst results showing five submitted jobs and five verified completions in the temporary EKS environment.",
+    number: "01",
+  },
+
   assemblemonitor: {
     image: assembleMonitorImage,
     label: "Cloud infrastructure and GitOps",
     alt: "Original AssembleMonitor construction management application landing page",
-    number: "01",
+    number: "02",
   },
 
   renewgrid: {
     image: renewGridImage,
     label: "CI/CD and infrastructure automation",
     alt: "Original RenewGrid e-waste management application landing page with recycling-themed hero",
-    number: "02",
+    number: "04",
   },
 
   callmissed: {
