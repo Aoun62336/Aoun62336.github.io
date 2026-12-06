@@ -21,6 +21,40 @@ interface Props {
 const { projectId } = Astro.props;
 
 const stories: Record<string, Story> = {
+  opsproof: {
+    title: "OpsProof",
+
+    problem:
+      "A queue can look healthy while an individual job is still stuck. I wanted to follow specific jobs from submission to completion and see whether an approved recovery had actually worked.",
+
+    built:
+      "I built a React and FastAPI operator workspace, a background-job workload using PostgreSQL and Redis Streams, and a separate worker that verifies experiment and recovery outcomes. I also set up local Kubernetes delivery and a temporary AWS EKS deployment.",
+
+    reason:
+      "Saving each job in PostgreSQL before publishing it to the queue gives the system a durable record to check. Having a separate worker verify recovery lets OpsProof check the outcome against the jobs and workload state.",
+
+    verification:
+      "A temporary EKS run verified all five submitted jobs with zero failures. Local Kubernetes records cover six fault scenarios and a three-mode scaling comparison. The AWS teardown audit found no outstanding resources among 59 recorded deployment identities.",
+
+    limitation:
+      "The EKS run used one job worker with recovery disabled, and the environment was torn down after verification. The recovery trials and scaling measurements came from local Kubernetes.",
+
+    evidence: [
+      {
+        label: "System architecture",
+        url: "https://github.com/Aoun62336/OpsProof/blob/main/docs/architecture/system.md",
+      },
+      {
+        label: "Recovery and verification",
+        url: "https://github.com/Aoun62336/OpsProof/blob/main/docs/operations/investigation-and-recovery.md",
+      },
+      {
+        label: "Recorded deployment and benchmark results",
+        url: "https://github.com/Aoun62336/OpsProof/tree/main/docs/public",
+      },
+    ],
+  },
+
   assemblemonitor: {
     title: "AssembleMonitor",
 

@@ -27,6 +27,7 @@ const test = base.extend({
 const routes = [
   '/',
   '/work/',
+  '/work/opsproof/',
   '/work/assemblemonitor/',
   '/work/renewgrid/',
   '/work/callmissed/',
@@ -62,8 +63,10 @@ test('homepage contains the main identity and photograph', async ({ page }) => {
   ).toBeVisible();
 
   await expect(
-    page.locator('.project-card'),
-  ).toHaveCount(3);
+    page.locator('.project-card h3'),
+  ).toHaveText(['OpsProof', 'AssembleMonitor', 'CallMissed AI Workspace', 'RenewGrid']);
+
+  await expect(page.locator('#work h2')).toHaveText("Systems I've built and worked on.");
 });
 
 test('project navigation works', async ({ page }) => {
@@ -74,11 +77,11 @@ test('project navigation works', async ({ page }) => {
     .first()
     .click();
 
-  await expect(page).toHaveURL(/\/work\/assemblemonitor\/$/);
+  await expect(page).toHaveURL(/\/work\/opsproof\/$/);
 
   await expect(
     page.getByRole('heading', {
-      name: 'AssembleMonitor',
+      name: 'OpsProof',
       exact: true,
     }),
   ).toBeVisible();
@@ -193,6 +196,7 @@ for (const route of routes) {
 }
 
 const evidenceCases = [
+  { slug: 'opsproof', imageCount: 5 },
   { slug: 'assemblemonitor', imageCount: 5 },
   { slug: 'renewgrid', imageCount: 5 },
   { slug: 'callmissed', imageCount: 5 },
@@ -314,6 +318,7 @@ test('all case studies provide working section navigation', async ({
   page,
 }) => {
   const projects = [
+    'opsproof',
     'assemblemonitor',
     'renewgrid',
     'callmissed',
@@ -363,7 +368,8 @@ test('all case studies provide working section navigation', async ({
 
 test('case studies fit narrow mobile screens', async ({ page }) => {
   const routes = [
-    '/work/assemblemonitor/',
+    '/work/opsproof/',
+  '/work/assemblemonitor/',
     '/work/renewgrid/',
     '/work/callmissed/',
   ];
@@ -462,6 +468,10 @@ test("social preview metadata and images are valid", async ({
     {
       route: "/",
       image: "home.png",
+    },
+    {
+      route: "/work/opsproof/",
+      image: "opsproof.png",
     },
     {
       route: "/work/assemblemonitor/",
@@ -618,6 +628,7 @@ test("engineering summaries provide explanations and evidence links", async ({
   page,
 }) => {
   for (const project of [
+    "opsproof",
     "assemblemonitor",
     "renewgrid",
     "callmissed",
@@ -731,6 +742,7 @@ test("notes and engineering stories do not overflow mobile screens", async ({
     "/notes/",
     "/notes/terraform-execution/",
     "/notes/jenkins-argocd-gitops/",
+    "/work/opsproof/",
     "/work/assemblemonitor/",
     "/work/renewgrid/",
     "/work/callmissed/",
@@ -764,6 +776,7 @@ test("every case-study contents link has a matching target", async ({
   page,
 }) => {
   const projects = [
+    "opsproof",
     "assemblemonitor",
     "renewgrid",
     "callmissed",
@@ -804,6 +817,7 @@ test("case studies show primary architecture before the article", async ({
   page,
 }) => {
   for (const project of [
+    "opsproof",
     "assemblemonitor",
     "renewgrid",
     "callmissed",

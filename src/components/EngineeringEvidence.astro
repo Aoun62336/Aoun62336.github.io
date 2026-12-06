@@ -2,6 +2,12 @@
 import { Image } from "astro:assets";
 import type { ImageMetadata } from "astro";
 
+import opsProofSystem from "../assets/project-media/opsproof-system.png";
+import opsProofAws from "../assets/project-media/opsproof-aws.png";
+import opsProofRecovery from "../assets/project-media/opsproof-recovery.png";
+import opsProofQueueBurst from "../assets/project-media/opsproof-queue-burst.png";
+import opsProofLocalRecovery from "../assets/project-media/opsproof-local-recovery.png";
+
 import assembleAws from "../assets/project-media/assemblemonitor-aws.png";
 import assembleGitops from "../assets/project-media/assemblemonitor-gitops.png";
 import assembleObservability from "../assets/project-media/assemblemonitor-observability.png";
@@ -35,6 +41,49 @@ interface EvidenceItem {
 const { projectId, mode = "all" } = Astro.props;
 
 const galleries: Record<string, EvidenceItem[]> = {
+  opsproof: [
+    {
+      image: opsProofSystem,
+      title: "OpsProof system architecture",
+      description:
+        "The private operator console, control plane, background-job workload, and public evidence site.",
+      alt:
+        "OpsProof system diagram showing the operator console, control plane, job-processing workload, and public evidence site.",
+    },
+    {
+      image: opsProofAws,
+      title: "AWS EKS deployment",
+      description:
+        "The network and service boundaries used for the temporary AWS deployment, including the private console and separate public ingress probe.",
+      alt:
+        "OpsProof AWS diagram showing EKS, private RDS, and the API Gateway route through an internal load balancer to the ingress probe.",
+    },
+    {
+      image: opsProofRecovery,
+      title: "Controlled worker recovery",
+      description:
+        "The local recovery flow from operator approval through a scoped worker restore and independent verification.",
+      alt:
+        "OpsProof recovery diagram showing approval, worker restoration, and separate outcome verification.",
+    },
+    {
+      image: opsProofQueueBurst,
+      title: "Queue Burst verification",
+      description:
+        "The recorded AWS EKS experiment verified all five submitted jobs with zero failures.",
+      alt:
+        "OpsProof experiment screen showing five submitted jobs, five verified completions, and zero failures.",
+    },
+    {
+      image: opsProofLocalRecovery,
+      title: "Local recovery outcome",
+      description:
+        "The local runbooks screen shows the approval requirements and independently verified worker restoration.",
+      alt:
+        "OpsProof local runbooks screen showing worker readiness and a successful verified recovery.",
+    },
+  ],
+
   assemblemonitor: [
     {
       image: assembleAws,

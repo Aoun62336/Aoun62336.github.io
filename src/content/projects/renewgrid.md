@@ -4,7 +4,7 @@ category: "CI/CD / CONTAINERS / INFRASTRUCTURE AS CODE"
 description: "An e-waste management application used to implement and verify CI/CD, container delivery, and local Terraform automation."
 role: "DevOps internship: CI/CD, container delivery, and local infrastructure automation"
 period: "2026"
-order: 2
+order: 4
 technologies:
   - GitHub Actions
   - Jenkins
